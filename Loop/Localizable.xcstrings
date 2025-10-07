@@ -1,6 +1,9 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "" : {
+
+    },
     " (pending: %@)" : {
       "comment" : "The string format appended to active insulin that describes pending insulin. (1: pending insulin)",
       "extractionState" : "manual",
@@ -459,6 +462,9 @@
         }
       }
     },
+    "—" : {
+
+    },
     "." : {
       "comment" : "Full stop character",
       "localizations" : {
@@ -529,6 +535,25 @@
           }
         }
       }
+    },
+    "(%lld items)" : {
+
+    },
+    "(%lld of %lld items)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "(%1$lld of %2$lld items)"
+          }
+        }
+      }
+    },
+    "(×%@)" : {
+
+    },
+    "%@" : {
+
     },
     "%@ %@" : {
       "comment" : "The format for an active custom preset. (1: preset symbol)(2: preset name)",
@@ -785,6 +810,18 @@
           }
         }
       }
+    },
+    "%@ credits exhausted. Please check your account billing or add credits to continue using AI food analysis." : {
+      "comment" : "Error when AI provider credits are exhausted"
+    },
+    "%@ g carbs" : {
+
+    },
+    "%@ quota exceeded. Please check your usage limits or upgrade your plan." : {
+      "comment" : "Error when AI provider quota is exceeded"
+    },
+    "%@ rate limit exceeded. Please wait a moment before trying again." : {
+      "comment" : "Error when AI provider rate limit is exceeded"
     },
     "%@ remaining" : {
       "comment" : "Estimated remaining duration with more than a minute",
@@ -2989,6 +3026,33 @@
         }
       }
     },
+    "%lld" : {
+
+    },
+    "%lld." : {
+
+    },
+    "%lld%%" : {
+
+    },
+    "• Check spelling carefully" : {
+
+    },
+    "• Try brand names (e.g., \"Cheerios\")" : {
+
+    },
+    "• Use simple, common food names" : {
+
+    },
+    "• Use the barcode scanner for packaged foods" : {
+
+    },
+    "×%@ applied to totals" : {
+
+    },
+    "×%@ for this item" : {
+
+    },
     "⚠️" : {
       "localizations" : {
         "da" : {
@@ -3034,6 +3098,12 @@
           }
         }
       }
+    },
+    "💡 Search Tips:" : {
+
+    },
+    "1. Open the USDA FoodData Central API Guide. 2. Sign in or create an account. 3. Request a new API key. 4. Copy and paste it here. The key activates immediately." : {
+
     },
     "15 min glucose regression coefficient (b₁), continued with decay over 30 min" : {
       "comment" : "Description of the prediction input effect for glucose momentum",
@@ -4808,6 +4878,9 @@
         }
       }
     },
+    "Add AI-powered nutrition analysis" : {
+
+    },
     "Add Carb Entry" : {
       "comment" : "Title of the user activity for adding carbs",
       "localizations" : {
@@ -5484,6 +5557,42 @@
           }
         }
       }
+    },
+    "Adjusted Servings:" : {
+
+    },
+    "Advanced Analysis" : {
+
+    },
+    "Advanced Dosing Insights" : {
+
+    },
+    "ADVANCED OPTIONS" : {
+
+    },
+    "AI" : {
+
+    },
+    "AI food analysis" : {
+      "comment" : "Accessibility label for AI camera button"
+    },
+    "AI Food Analysis" : {
+
+    },
+    "AI nutritional estimates are approximations only. Verify information before dosing; this is not medical advice." : {
+
+    },
+    "AI service error (code: %d)" : {
+      "comment" : "Error for API failures"
+    },
+    "AI service not found (404). Please check your API configuration." : {
+      "comment" : "Error for 404 API failures"
+    },
+    "AI Settings" : {
+
+    },
+    "AI suggested based on meal composition" : {
+
     },
     "Alert Management" : {
       "comment" : "Alert Permissions button text\nTitle of alert management screen",
@@ -6509,6 +6618,33 @@
         }
       }
     },
+    "Analysis Error" : {
+
+    },
+    "Analysis Mode" : {
+
+    },
+    "ANALYSIS MODE" : {
+
+    },
+    "Analysis Status" : {
+
+    },
+    "Analysis timed out. Please check your network connection and try again." : {
+      "comment" : "Error when AI analysis times out"
+    },
+    "Analyzing food with AI..." : {
+
+    },
+    "Anthropic Claude" : {
+
+    },
+    "Anthropic Claude: excellent reasoning for detailed analysis." : {
+
+    },
+    "API access forbidden (403). Your API key may be invalid or you've exceeded your quota." : {
+      "comment" : "Error for 403 API failures"
+    },
     "API Key" : {
       "comment" : "The title of the amplitude API key credential",
       "extractionState" : "manual",
@@ -6640,6 +6776,12 @@
           }
         }
       }
+    },
+    "API KEY CONFIGURATION" : {
+
+    },
+    "API Key Required" : {
+
     },
     "API Secret" : {
       "comment" : "The title of the nightscout API secret credential",
@@ -6778,6 +6920,9 @@
           }
         }
       }
+    },
+    "API version (Azure only, e.g., 2024-06-01)" : {
+
     },
     "App Profile" : {
       "comment" : "Settings app profile section",
@@ -7857,6 +8002,9 @@
         }
       }
     },
+    "Barcode scanning failed: %@" : {
+      "comment" : "Error message when scanning fails"
+    },
     "Basal Rate Schedule" : {
       "comment" : "Details for configuration error when basal rate schedule is missing",
       "localizations" : {
@@ -8120,6 +8268,9 @@
         }
       }
     },
+    "Base URL (e.g., https://api.openai.com)" : {
+
+    },
     "Based on your predicted glucose, no bolus is recommended." : {
       "comment" : "Caption for bolus screen notice when no bolus is recommended for the predicted glucose",
       "localizations" : {
@@ -8196,6 +8347,9 @@
           }
         }
       }
+    },
+    "Better photos = better estimates" : {
+
     },
     "Bluetooth\nOff" : {
       "comment" : "Message to the user to that the bluetooth is off",
@@ -9229,6 +9383,36 @@
           }
         }
       }
+    },
+    "Bring your own (OpenAI-compatible)" : {
+
+    },
+    "BYO" : {
+
+    },
+    "BYO Connection Test" : {
+
+    },
+    "BYO is for AI Image Analysis only (OpenAI-compatible endpoints, including Azure). Test connection only checks connectivity/auth — it does not validate model compatibility. GPT-5 support may be limited across many API providers at this time. BYO is experimental and unsupported; your mileage may vary." : {
+
+    },
+    "cal" : {
+
+    },
+    "Camera Access Required" : {
+
+    },
+    "Camera in use by another app" : {
+      "comment" : "Error message when camera session setup fails"
+    },
+    "Camera is not available on this device" : {
+      "comment" : "Error message when camera is not available"
+    },
+    "Camera not available in iOS Simulator" : {
+      "comment" : "Error message when camera is not available in simulator"
+    },
+    "Camera permission is required to scan barcodes" : {
+      "comment" : "Error message when camera permission is denied"
     },
     "Cancel" : {
       "comment" : "Button label for cancel\nCancel button for reset loop alert\nCancel export button title\nThe title of the cancel action in an action sheet",
@@ -10371,6 +10555,12 @@
         }
       }
     },
+    "Carbs shown are for pictured portion" : {
+
+    },
+    "Carbs shown for %@ × 1 medium item" : {
+
+    },
     "Caution" : {
       "localizations" : {
         "da" : {
@@ -10674,6 +10864,15 @@
           }
         }
       }
+    },
+    "ChatGPT Configuration" : {
+
+    },
+    "Check Account" : {
+
+    },
+    "Check Permissions" : {
+
     },
     "Check settings" : {
       "comment" : "Details for configuration error when one or more loop settings are missing",
@@ -11117,6 +11316,9 @@
         }
       }
     },
+    "Check your spelling and try again" : {
+      "comment" : "Primary suggestion when no food search results"
+    },
     "Choose a longer absorption time for larger meals, or those containing fats and proteins. This is only guidance to the algorithm and need not be exact." : {
       "comment" : "Carb entry section footer text explaining absorption time",
       "localizations" : {
@@ -11226,6 +11428,7 @@
     },
     "Choose Favorite:" : {
       "comment" : "The label for the row where you choose saved Favorite Food",
+      "extractionState" : "stale",
       "localizations" : {
         "da" : {
           "stringUnit" : {
@@ -11258,6 +11461,15 @@
           }
         }
       }
+    },
+    "Choose from Library" : {
+
+    },
+    "Choose which AI service you want to use for food analysis" : {
+
+    },
+    "Claude Configuration" : {
+
     },
     "Close" : {
       "comment" : "Button title to close view\nThe button label of the action used to dismiss the unsafe notification permission alert",
@@ -11341,6 +11553,9 @@
           }
         }
       }
+    },
+    "Close other audio apps and try again" : {
+      "comment" : "Recovery suggestion when audio session setup fails"
     },
     "Closed Loop" : {
       "comment" : "The title text for the looping enabled switch cell",
@@ -12135,6 +12350,9 @@
         }
       }
     },
+    "Confidence:" : {
+
+    },
     "Configuration" : {
       "comment" : "The title of the Configuration section in settings",
       "localizations" : {
@@ -12384,6 +12602,9 @@
           }
         }
       }
+    },
+    "Configure the service used for each type of search. AI Image Analysis controls what happens when you take photos of food." : {
+
     },
     "Continue" : {
       "comment" : "Button label for continue\nDefault alert dismissal",
@@ -13329,6 +13550,12 @@
           }
         }
       }
+    },
+    "Current Mode: %@" : {
+
+    },
+    "Custom endpoint path (non-Azure), e.g., /v1/chat/completions or /openai/v1/chat/completions" : {
+
     },
     "Custom Override" : {
       "comment" : "The title of the cell indicating a generic temporary override is enabled",
@@ -14908,6 +15135,9 @@
         }
       }
     },
+    "Deployment name (Azure), e.g., gpt-5-test" : {
+
+    },
     "Diabetes Treatment" : {
       "comment" : "Descriptive text for Therapy Settings",
       "localizations" : {
@@ -15061,6 +15291,9 @@
           }
         }
       }
+    },
+    "Difference:" : {
+
     },
     "Disables" : {
       "comment" : "The action hint of the workout mode toggle button when enabled",
@@ -15714,6 +15947,12 @@
         }
       }
     },
+    "Enable advanced dosing advice including Fat/Protein Units (FPUs) calculations." : {
+
+    },
+    "Enable FoodFinder" : {
+
+    },
     "Enable Glucose Based Partial Application" : {
       "comment" : "Title for Glucose Based Partial Application toggle",
       "localizations" : {
@@ -15783,6 +16022,9 @@
           }
         }
       }
+    },
+    "Enable this to show FoodFinder in the carb entry screen. Requires Internet connection. When disabled, the feature is hidden but settings are preserved." : {
+
     },
     "Enables" : {
       "comment" : "The action hint of the workout mode toggle button when disabled",
@@ -16713,6 +16955,9 @@
         }
       }
     },
+    "Estimated from menu text" : {
+
+    },
     "Event History" : {
       "comment" : "Segmented button title for insulin delivery log event history",
       "localizations" : {
@@ -17372,6 +17617,18 @@
         }
       }
     },
+    "Failed to create analysis request" : {
+      "comment" : "Error when request creation fails"
+    },
+    "Failed to decode response: %@" : {
+      "comment" : "Error message for JSON decoding failure"
+    },
+    "Failed to parse AI analysis results" : {
+      "comment" : "Error when response parsing fails"
+    },
+    "Failed to process image for analysis" : {
+      "comment" : "Error when image processing fails"
+    },
     "Failed to Resume Insulin Delivery" : {
       "comment" : "The alert title for a resume error",
       "localizations" : {
@@ -17461,6 +17718,12 @@
         }
       }
     },
+    "Failed to setup audio session for recording" : {
+      "comment" : "Error message when audio session setup fails"
+    },
+    "fat" : {
+
+    },
     "Favorite Foods" : {
       "comment" : "Title for Favorite Foods view"
     },
@@ -17504,6 +17767,9 @@
           }
         }
       }
+    },
+    "Favorite:" : {
+      "comment" : "The label for the row where you choose saved Favorite Food"
     },
     "Fiasp" : {
       "comment" : "Title of insulin model preset",
@@ -17630,6 +17896,12 @@
           }
         }
       }
+    },
+    "fiber" : {
+
+    },
+    "Finding the best matches for you" : {
+      "comment" : "Subtitle shown while searching for foods"
     },
     "Fingerstick Glucose" : {
       "comment" : "Label for manual glucose entry row on bolus screen",
@@ -17803,6 +18075,9 @@
         }
       }
     },
+    "Food Details" : {
+
+    },
     "Food Type" : {
       "comment" : "Label for food type entry on add favorite food screen",
       "localizations" : {
@@ -17849,6 +18124,15 @@
           }
         }
       }
+    },
+    "FOODFINDER" : {
+
+    },
+    "FOODFINDER PROVIDER" : {
+
+    },
+    "FoodFinder Settings" : {
+
     },
     "For %1$@" : {
       "comment" : "The format string used to describe a finite workout targets duration",
@@ -18316,6 +18600,12 @@
           }
         }
       }
+    },
+    "g carbs" : {
+
+    },
+    "Gemini Configuration" : {
+
     },
     "Get help with Alert Permissions" : {
       "comment" : "Get help with Alert Permissions support button text",
@@ -19177,6 +19467,24 @@
         }
       }
     },
+    "Go to Settings > Privacy & Security > Camera and enable access for Loop" : {
+      "comment" : "Recovery suggestion when camera permission is denied"
+    },
+    "Go to Settings > Privacy & Security > Microphone and enable access for Loop" : {
+      "comment" : "Recovery suggestion when microphone permission is denied"
+    },
+    "Go to Settings > Privacy & Security > Speech Recognition and enable access for Loop" : {
+      "comment" : "Recovery suggestion when speech recognition permission is denied"
+    },
+    "Google Gemini" : {
+
+    },
+    "Google Gemini: great recognition with generous free limits." : {
+
+    },
+    "GPT-5 Not Available" : {
+
+    },
     "HARDWARE SOUNDS" : {
       "localizations" : {
         "da" : {
@@ -19256,6 +19564,9 @@
           }
         }
       }
+    },
+    "Hold steady for best results" : {
+
     },
     "How can I silence non-Critical Alerts?" : {
       "localizations" : {
@@ -19365,6 +19676,15 @@
           }
         }
       }
+    },
+    "How to get a key" : {
+
+    },
+    "How to get API keys" : {
+
+    },
+    "How to obtain a USDA API key:" : {
+
     },
     "How to update (LoopDocs)" : {
       "comment" : "The title text for how to update",
@@ -21074,6 +21394,18 @@
         }
       }
     },
+    "Invalid API request (400). Please check your API key configuration in FoodFinder Settings." : {
+      "comment" : "Error for 400 API failures"
+    },
+    "Invalid API response" : {
+      "comment" : "Error message for invalid OpenFoodFacts response"
+    },
+    "Invalid API URL" : {
+      "comment" : "Error message for invalid OpenFoodFacts URL"
+    },
+    "Invalid barcode format" : {
+      "comment" : "Error message for invalid barcode"
+    },
     "Invalid Bolus Amount" : {
       "comment" : "Bolus error description: invalid bolus amount.",
       "localizations" : {
@@ -21489,6 +21821,9 @@
           }
         }
       }
+    },
+    "Invalid response from AI service" : {
+      "comment" : "Error for invalid API response"
     },
     "iOS Critical Alerts and Time Sensitive Alerts are types of Apple notifications. They are used for high-priority events. Some examples include:" : {
       "localizations" : {
@@ -22052,6 +22387,9 @@
         }
       }
     },
+    "Leave blank for most providers. Only needed for non-Azure providers whose Chat Completions path differs from the OpenAI default. For example: Together.ai uses '/v1/chat/completions', Groq uses '/openai/v1/chat/completions'. Azure ignores this field because it uses the deployment-based path." : {
+
+    },
     "Less than a minute remaining" : {
       "comment" : "Estimated remaining duration with less than a minute",
       "localizations" : {
@@ -22140,6 +22478,9 @@
           }
         }
       }
+    },
+    "Listening..." : {
+
     },
     "Loading..." : {
       "comment" : "The loading message for the diagnostic report screen",
@@ -23015,6 +23356,12 @@
         }
       }
     },
+    "Loop needs camera access to scan barcodes. Please enable camera access in Settings." : {
+
+    },
+    "Loop needs microphone and speech recognition access to perform voice searches. Please enable these permissions in Settings." : {
+
+    },
     "Loop normally gives 40% of your predicted insulin needs each dosing cycle.\n\nWhen the Glucose Based Partial Application experiment is enabled, Loop will vary the percentage of recommended bolus delivered each cycle with glucose level.\n\nNear correction range, it will use 20% (similar to Temp Basal), and gradually increase to a maximum of 80% at high glucose (200 mg/dL, 11.1 mmol/L).\n\nPlease be aware that during fast rising glucose, such as after an unannounced meal, this feature, combined with velocity and retrospective correction effects, may result in a larger dose than your ISF would call for." : {
       "comment" : "Description of Glucose Based Partial Application toggle."
     },
@@ -23889,6 +24236,9 @@
         }
       }
     },
+    "MEDICAL DISCLAIMER" : {
+
+    },
     "mg/dL" : {
       "comment" : "The short unit display string for milligrams of glucose per decilter",
       "localizations" : {
@@ -24007,6 +24357,9 @@
           }
         }
       }
+    },
+    "Microphone permission is required for voice search" : {
+      "comment" : "Error message when microphone permission is denied"
     },
     "Missed Meal Notifications" : {
       "comment" : "Title for missed meal notifications toggle",
@@ -24393,6 +24746,12 @@
           }
         }
       }
+    },
+    "Model (OpenAI), e.g., gpt-4o" : {
+
+    },
+    "Models Used:" : {
+
     },
     "Momentum effects" : {
       "comment" : "Details for missing data error when momentum effects are missing",
@@ -25042,6 +25401,9 @@
         }
       }
     },
+    "Network error: %@" : {
+      "comment" : "Error for network failures\nError message for network failures"
+    },
     "New Favorite Food" : {
       "comment" : "Title of new favorite food screen"
     },
@@ -25205,6 +25567,9 @@
           }
         }
       }
+    },
+    "No API key configured. Please go to FoodFinder Settings to set up your API key." : {
+      "comment" : "Error when API key is missing"
     },
     "No Bolus Recommended" : {
       "comment" : "Title for bolus screen notice when no bolus is recommended\nTitle for bolus screen warning when glucose is below suspend threshold, and a bolus is not recommended\nTitle for bolus screen warning when no bolus is recommended",
@@ -25413,6 +25778,12 @@
           }
         }
       }
+    },
+    "No data received" : {
+      "comment" : "Error message when no data received from OpenFoodFacts"
+    },
+    "No Foods Found" : {
+      "comment" : "Title when no food search results"
     },
     "No Maximum Bolus Configured" : {
       "comment" : "Alert title for a missing maximum bolus setting error",
@@ -26957,6 +27328,15 @@
         }
       }
     },
+    "OpenAI Chat GPT" : {
+
+    },
+    "OpenAI: highly accurate vision models (GPT-4o/GPT-5). ~$0.01/image. GPT-5 are large models - they will be slower." : {
+
+    },
+    "Organization ID (optional)" : {
+
+    },
     "Override Presets" : {
       "comment" : "The title text for the override presets",
       "extractionState" : "manual",
@@ -28071,6 +28451,12 @@
         }
       }
     },
+    "Processing..." : {
+
+    },
+    "Product not found" : {
+      "comment" : "Error message when product is not found in OpenFoodFacts database"
+    },
     "Profile Expiration" : {
       "comment" : "Settings App Profile expiration view",
       "localizations" : {
@@ -28313,6 +28699,12 @@
           }
         }
       }
+    },
+    "protein" : {
+
+    },
+    "Provider" : {
+
     },
     "Pump" : {
       "comment" : "The title of the pump section in settings",
@@ -30735,6 +31127,12 @@
         }
       }
     },
+    "Reset to Default" : {
+
+    },
+    "Retake Photo" : {
+
+    },
     "Retrospective Correction" : {
       "comment" : "Title of the prediction input effect for retrospective correction",
       "localizations" : {
@@ -30985,6 +31383,9 @@
         }
       }
     },
+    "Retry Analysis" : {
+
+    },
     "Save" : {
       "localizations" : {
         "da" : {
@@ -31166,6 +31567,12 @@
         }
       }
     },
+    "Scan barcode" : {
+      "comment" : "Accessibility label for barcode scan button"
+    },
+    "Scan Barcode" : {
+
+    },
     "Scheduled" : {
       "comment" : "Scheduled Delivery status text",
       "localizations" : {
@@ -31243,6 +31650,21 @@
         }
       }
     },
+    "Search Error" : {
+      "comment" : "Title for food search error"
+    },
+    "Search foods..." : {
+      "comment" : "Placeholder text for food search field"
+    },
+    "Search for \"%@\"" : {
+
+    },
+    "Search for Food" : {
+
+    },
+    "Searching foods" : {
+      "comment" : "Text shown while searching for foods"
+    },
     "Selecting a favorite food in the carb entry screen automatically fills in the carb quantity, food type, and absorption time fields! Tap the add button below to create your first favorite food!" : {
       "localizations" : {
         "da" : {
@@ -31316,6 +31738,9 @@
           }
         }
       }
+    },
+    "Server error (%d)" : {
+      "comment" : "Error message for server errors"
     },
     "Services" : {
       "comment" : "The title of the services section in settings",
@@ -31435,6 +31860,9 @@
           }
         }
       }
+    },
+    "Servings" : {
+
     },
     "Settings" : {
       "comment" : "Label of button that navigation user to iOS Settings\nSettings screen title\nThe label of the settings button",
@@ -32263,6 +32691,12 @@
         }
       }
     },
+    "Speech recognition is not available on this device" : {
+      "comment" : "Error message when speech recognition is not available"
+    },
+    "Speech recognition permission is required for voice search" : {
+      "comment" : "Error message when speech recognition permission is denied"
+    },
     "Start time is out of range: %@" : {
       "comment" : "Carb error description: invalid start time is out of range.",
       "localizations" : {
@@ -32572,6 +33006,9 @@
         }
       }
     },
+    "Stop" : {
+
+    },
     "Support" : {
       "comment" : "Section title for Support\nThe title of the support section in settings",
       "localizations" : {
@@ -32660,6 +33097,9 @@
           }
         }
       }
+    },
+    "Supports traditional barcodes and QR codes" : {
+
     },
     "Suspend Threshold" : {
       "comment" : "The title text in settings",
@@ -32815,6 +33255,9 @@
           }
         }
       }
+    },
+    "Take a Photo" : {
+
     },
     "Tap here to set up a CGM" : {
       "comment" : "Descriptive text for button to add CGM device",
@@ -33082,6 +33525,9 @@
           }
         }
       }
+    },
+    "Tap the microphone to start voice search" : {
+
     },
     "Tap to Add" : {
       "comment" : "The subtitle of the cell displaying an action to add a manually measurement glucose value",
@@ -33444,6 +33890,9 @@
         }
       }
     },
+    "Test connection" : {
+
+    },
     "TestFlight" : {
       "comment" : "Settings app TestFlight section",
       "localizations" : {
@@ -33607,6 +34056,9 @@
           }
         }
       }
+    },
+    "Testing…" : {
+
     },
     "The bolus amount entered is smaller than the minimum deliverable." : {
       "comment" : "Alert message for a bolus too small validation error",
@@ -33850,6 +34302,9 @@
           }
         }
       }
+    },
+    "The camera is being used by another app. Close other camera apps (Camera, FaceTime, Instagram, etc.) and tap 'Try Again'." : {
+      "comment" : "Recovery suggestion when session setup fails"
     },
     "The legacy model used by Loop, allowing customization of action duration." : {
       "comment" : "Subtitle description of Walsh insulin model setting",
@@ -34435,6 +34890,9 @@
         }
       }
     },
+    "The scanned barcode is not valid" : {
+      "comment" : "Error message when barcode is invalid"
+    },
     "Therapy Settings" : {
       "comment" : "Title text for button to Therapy Settings",
       "localizations" : {
@@ -34524,6 +34982,9 @@
         }
       }
     },
+    "This AI provider requires an API key. Please enter your API key in the settings below." : {
+
+    },
     "This option only applies when Loop's Dosing Strategy is set to Automatic Bolus." : {
       "comment" : "String shown when glucose based partial application cannot be enabled because dosing strategy is not set to Automatic Bolus",
       "localizations" : {
@@ -34564,6 +35025,9 @@
           }
         }
       }
+    },
+    "This will call: %@" : {
+
     },
     "Time Sensitive Alerts" : {
       "localizations" : {
@@ -34681,6 +35145,12 @@
           }
         }
       }
+    },
+    "Too many requests sent to your AI provider. Please wait a moment before trying again." : {
+
+    },
+    "Too many requests. Please try again later." : {
+      "comment" : "Error message for API rate limiting"
     },
     "Transmitter Low Battery" : {
       "localizations" : {
@@ -34810,6 +35280,21 @@
           }
         }
       }
+    },
+    "Try Different Provider" : {
+
+    },
+    "Try moving the camera closer to the barcode or ensuring good lighting" : {
+      "comment" : "Recovery suggestion when scanning fails"
+    },
+    "Try scanning a different barcode or use manual search" : {
+      "comment" : "Recovery suggestion when barcode is invalid"
+    },
+    "Try simpler terms like \"bread\" or \"apple\", or scan a barcode" : {
+      "comment" : "Secondary suggestion when no food search results"
+    },
+    "Try speaking more clearly or ensure you're in a quiet environment" : {
+      "comment" : "Recovery suggestion when recognition fails"
     },
     "Turn off the volume on your iOS device or add %1$@ as an allowed app to each Focus Mode. Time Sensitive and Critical Alerts will still sound, but non-Critical Alerts will be silenced." : {
       "comment" : "Description text for temporarily silencing non-critical alerts (1: app name)",
@@ -35784,6 +36269,9 @@
         }
       }
     },
+    "Unknown Product" : {
+      "comment" : "Fallback name for products without names"
+    },
     "Unknown time" : {
       "comment" : "Unknown amount of time in settings' profile expiration section",
       "localizations" : {
@@ -35936,6 +36424,12 @@
           }
         }
       }
+    },
+    "Unsaved" : {
+
+    },
+    "Unsaved changes aren’t persisted. Tap Save (top-right) to keep them. Testing does not save." : {
+
     },
     "Unsupported Notification Service: %1$@" : {
       "comment" : "Error message when a service can't be found to handle a push notification. (1: Service Identifier)",
@@ -36344,6 +36838,27 @@
         }
       }
     },
+    "USDA DATABASE (TEXT SEARCH)" : {
+
+    },
+    "USDA serving:" : {
+
+    },
+    "Use Cancel to retake photo" : {
+
+    },
+    "Use GPT-5 Models" : {
+
+    },
+    "Use manual search or test on a physical device with a camera" : {
+      "comment" : "Recovery suggestion when camera is not available in simulator"
+    },
+    "Use manual search or try on a device that supports speech recognition" : {
+      "comment" : "Recovery suggestion when speech recognition is not available"
+    },
+    "Use manual search or try on a device with a camera" : {
+      "comment" : "Recovery suggestion when camera is not available"
+    },
     "Use Pre-Meal Preset" : {
       "comment" : "The title of the alert controller used to select a duration for pre-meal targets",
       "localizations" : {
@@ -36689,6 +37204,27 @@
         }
       }
     },
+    "Verifying GPT-5 access…" : {
+
+    },
+    "Voice recognition failed: %@" : {
+      "comment" : "Error message when voice recognition fails"
+    },
+    "Voice Search" : {
+
+    },
+    "Voice Search Permissions" : {
+
+    },
+    "Voice search timed out" : {
+      "comment" : "Error message when voice search times out"
+    },
+    "Voice search was cancelled" : {
+      "comment" : "Error message when user cancels voice search"
+    },
+    "Wait and Retry" : {
+
+    },
     "Walsh" : {
       "comment" : "Title of insulin model setting",
       "extractionState" : "manual",
@@ -36931,6 +37467,9 @@
           }
         }
       }
+    },
+    "What I see:" : {
+
     },
     "When current or forecasted glucose is below the glucose safety limit, Loop will not recommend a bolus, and will always recommend a temporary basal rate of 0 units per hour." : {
       "comment" : "Explanation of glucose safety limit",
@@ -37422,6 +37961,15 @@
         }
       }
     },
+    "Why %@ hours?" : {
+
+    },
+    "Why add a key?" : {
+
+    },
+    "Without your own key, searches use a public DEMO_KEY that is heavily rate-limited and often returns 429 errors. Adding your free personal key avoids this." : {
+
+    },
     "Workout Targets" : {
       "comment" : "The label of the workout mode toggle button",
       "localizations" : {
@@ -37879,6 +38427,9 @@
         }
       }
     },
+    "You said:" : {
+
+    },
     "Your %1$@’s time has been changed. %2$@ needs accurate time records to make predictions about your glucose and adjust your insulin accordingly.\n\nCheck in your %1$@ Settings (General / Date & Time) and verify that 'Set Automatically' is turned ON. Failure to resolve could lead to serious under-delivery or over-delivery of insulin." : {
       "comment" : "Time change alert body. (1: app name)",
       "localizations" : {
@@ -37955,6 +38506,12 @@
           }
         }
       }
+    },
+    "Your AI provider has run out of credits. Please check your account billing or try a different provider." : {
+
+    },
+    "Your AI provider quota has been exceeded. Please check your usage limits or try a different provider." : {
+
     },
     "Your glucose is below %1$@. Are you sure you want to bolus?" : {
       "comment" : "Format string for simple bolus screen warning when glucose is below glucose warning limit.",

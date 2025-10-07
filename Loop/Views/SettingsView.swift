@@ -49,6 +49,7 @@ public struct SettingsView: View {
                 rawValue
             }
             
+            case aiSettings
             case favoriteFoods
             case therapySettings
         }
@@ -84,6 +85,7 @@ public struct SettingsView: View {
                     deviceSettingsSection
                     if FeatureFlags.allowExperimentalFeatures {
                         favoriteFoodsSection
+                        aiSettingsSection
                     }
                     if (viewModel.pumpManagerSettingsViewModel.isTestingDevice || viewModel.cgmManagerSettingsViewModel.isTestingDevice) && viewModel.showDeleteTestData {
                         deleteDataSection
@@ -155,6 +157,8 @@ public struct SettingsView: View {
                     .environment(\.glucoseTintColor, self.glucoseTintColor)
                     .environment(\.guidanceColors, self.guidanceColors)
                     .environment(\.insulinTintColor, self.insulinTintColor)
+                case .aiSettings:
+                    AISettingsView()
                 case .favoriteFoods:
                     FavoriteFoodsView()
                 }
@@ -371,6 +375,18 @@ extension SettingsView {
                         imageView: Image("Favorite Foods Icon").renderingMode(.template).foregroundColor(carbTintColor),
                         label: "Favorite Foods",
                         descriptiveText: "Simplify Carb Entry")
+        }
+    }
+    
+    private var aiSettingsSection: some View {
+        Section {
+            LargeButton(action: { sheet = .aiSettings },
+                        includeArrow: true,
+                        imageView: Image(systemName: "fork.knife.circle.fill").resizable().renderingMode(.template)
+                            .foregroundColor(.purple)
+                            .frame(width: 35, height: 35),
+                        label: "FoodFinder",
+                        descriptiveText: "Food Search & AI Providers")
         }
     }
     

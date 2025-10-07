@@ -233,6 +233,20 @@
 		4FF4D0F81E1725B000846527 /* NibLoadable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 434F54561D287FDB002A9274 /* NibLoadable.swift */; };
 		4FF4D1001E18374700846527 /* WatchContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF4D0FF1E18374700846527 /* WatchContext.swift */; };
 		4FF4D1011E18375000846527 /* WatchContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF4D0FF1E18374700846527 /* WatchContext.swift */; };
+		600E528A2E1569AD004D0346 /* VoiceSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52892E1569AD004D0346 /* VoiceSearchView.swift */; };
+		600E528B2E1569AD004D0346 /* BarcodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52862E1569AD004D0346 /* BarcodeScannerView.swift */; };
+		600E528C2E1569AD004D0346 /* FoodSearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52872E1569AD004D0346 /* FoodSearchBar.swift */; };
+		600E528D2E1569AD004D0346 /* AICameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52842E1569AD004D0346 /* AICameraView.swift */; };
+		600E528E2E1569AD004D0346 /* FoodSearchResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52882E1569AD004D0346 /* FoodSearchResultsView.swift */; };
+		600E528F2E1569AD004D0346 /* AISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52852E1569AD004D0346 /* AISettingsView.swift */; };
+		600E52972E1569C5004D0346 /* OpenFoodFactsModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52952E1569C5004D0346 /* OpenFoodFactsModels.swift */; };
+		600E52982E1569C5004D0346 /* VoiceSearchResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52962E1569C5004D0346 /* VoiceSearchResult.swift */; };
+		600E52992E1569C5004D0346 /* BarcodeScanResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E52942E1569C5004D0346 /* BarcodeScanResult.swift */; };
+		600E529B2E1569D3004D0346 /* OpenFoodFactsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600E529A2E1569D3004D0346 /* OpenFoodFactsService.swift */; };
+		60DAE6D52E15845B005972E0 /* BarcodeScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DAE6D12E15845B005972E0 /* BarcodeScannerTests.swift */; };
+		60DAE6D62E15845B005972E0 /* FoodSearchIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DAE6D22E15845B005972E0 /* FoodSearchIntegrationTests.swift */; };
+		60DAE6D72E15845B005972E0 /* OpenFoodFactsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DAE6D32E15845B005972E0 /* OpenFoodFactsTests.swift */; };
+		60DAE6D82E15845B005972E0 /* VoiceSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DAE6D42E15845B005972E0 /* VoiceSearchTests.swift */; };
 		7D23667D21250C7E0028B67D /* LocalizedString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D23667C21250C7E0028B67D /* LocalizedString.swift */; };
 		7E69CFFC2A16A77E00203CBD /* ResetLoopManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E69CFFB2A16A77E00203CBD /* ResetLoopManager.swift */; };
 		84AA81D32A4A27A3000B658B /* LoopWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84AA81D22A4A27A3000B658B /* LoopWidgets.swift */; };
@@ -968,6 +982,20 @@
 		4FDDD23620DC51DF00D04B16 /* LoopDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopDataManager.swift; sourceTree = "<group>"; };
 		4FF4D0FF1E18374700846527 /* WatchContext.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WatchContext.swift; sourceTree = "<group>"; };
 		4FFEDFBE20E5CF22000BFC58 /* ChartHUDController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartHUDController.swift; sourceTree = "<group>"; };
+		600E52842E1569AD004D0346 /* AICameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICameraView.swift; sourceTree = "<group>"; };
+		600E52852E1569AD004D0346 /* AISettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AISettingsView.swift; sourceTree = "<group>"; };
+		600E52862E1569AD004D0346 /* BarcodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerView.swift; sourceTree = "<group>"; };
+		600E52872E1569AD004D0346 /* FoodSearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodSearchBar.swift; sourceTree = "<group>"; };
+		600E52882E1569AD004D0346 /* FoodSearchResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodSearchResultsView.swift; sourceTree = "<group>"; };
+		600E52892E1569AD004D0346 /* VoiceSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSearchView.swift; sourceTree = "<group>"; };
+		600E52942E1569C5004D0346 /* BarcodeScanResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScanResult.swift; sourceTree = "<group>"; };
+		600E52952E1569C5004D0346 /* OpenFoodFactsModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFoodFactsModels.swift; sourceTree = "<group>"; };
+		600E52962E1569C5004D0346 /* VoiceSearchResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSearchResult.swift; sourceTree = "<group>"; };
+		600E529A2E1569D3004D0346 /* OpenFoodFactsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFoodFactsService.swift; sourceTree = "<group>"; };
+		60DAE6D12E15845B005972E0 /* BarcodeScannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerTests.swift; sourceTree = "<group>"; };
+		60DAE6D22E15845B005972E0 /* FoodSearchIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodSearchIntegrationTests.swift; sourceTree = "<group>"; };
+		60DAE6D32E15845B005972E0 /* OpenFoodFactsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFoodFactsTests.swift; sourceTree = "<group>"; };
+		60DAE6D42E15845B005972E0 /* VoiceSearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSearchTests.swift; sourceTree = "<group>"; };
 		7D23667C21250C7E0028B67D /* LocalizedString.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = LocalizedString.swift; path = LoopUI/Common/LocalizedString.swift; sourceTree = SOURCE_ROOT; };
 		7D9BEEE62335A6B3005DCFD6 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		7D9BEEE82335A6B9005DCFD6 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
@@ -1380,6 +1408,10 @@
 		F5E0BDE327E1D7230033557E /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = he.lproj/Localizable.strings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		600E52BB2E156B40004D0346 /* Services */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Services; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		14B1735928AED9EC006CCD7C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
@@ -1603,6 +1635,9 @@
 		43757D131C06F26C00910CB9 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				600E52942E1569C5004D0346 /* BarcodeScanResult.swift */,
+				600E52952E1569C5004D0346 /* OpenFoodFactsModels.swift */,
+				600E52962E1569C5004D0346 /* VoiceSearchResult.swift */,
 				DDC389F52A2B61750066E2E8 /* ApplicationFactorStrategy.swift */,
 				B4E2022F2661063E009421B5 /* AutomaticDosingStatus.swift */,
 				A9FB75F0252BE320004C7D3F /* BolusDosingDecision.swift */,
@@ -1670,6 +1705,7 @@
 		43776F8E1B8022E90074EA36 /* Loop */ = {
 			isa = PBXGroup;
 			children = (
+				600E52BB2E156B40004D0346 /* Services */,
 				C16DA84022E8E104008624C2 /* Plugins */,
 				B66D1F322E6A5D6600471149 /* Localizable.xcstrings */,
 				B66D1F382E6A5D6600471149 /* InfoPlist.xcstrings */,
@@ -1907,6 +1943,12 @@
 		43F5C2CF1B92A2ED003EB13D /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				600E52842E1569AD004D0346 /* AICameraView.swift */,
+				600E52852E1569AD004D0346 /* AISettingsView.swift */,
+				600E52862E1569AD004D0346 /* BarcodeScannerView.swift */,
+				600E52872E1569AD004D0346 /* FoodSearchBar.swift */,
+				600E52882E1569AD004D0346 /* FoodSearchResultsView.swift */,
+				600E52892E1569AD004D0346 /* VoiceSearchView.swift */,
 				1452F4AA2A851EDF00F8B9E4 /* AddEditFavoriteFoodView.swift */,
 				B4001CED28CBBC82002FB414 /* AlertManagementView.swift */,
 				897A5A9524C2175B00C4E71D /* BolusEntryView.swift */,
@@ -1946,6 +1988,7 @@
 		43F5C2E41B93C5D4003EB13D /* Managers */ = {
 			isa = PBXGroup;
 			children = (
+				600E529A2E1569D3004D0346 /* OpenFoodFactsService.swift */,
 				B42D124228D371C400E43D22 /* AlertMuter.swift */,
 				1D6B1B6626866D89009AC446 /* AlertPermissionsChecker.swift */,
 				439897361CD2F80600223065 /* AnalyticsServicesManager.swift */,
@@ -2682,6 +2725,9 @@
 				E9B07F93253BBA6500BAD8F8 /* PBXTargetDependency */,
 				14B1736828AED9EE006CCD7C /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				600E52BB2E156B40004D0346 /* Services */,
+			);
 			name = Loop;
 			packageProductDependencies = (
 				C1F00C5F285A802A006302C5 /* SwiftCharts */,
@@ -3318,6 +3364,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				C17824A51E1AD4D100D9D25C /* ManualBolusRecommendation.swift in Sources */,
+				600E528A2E1569AD004D0346 /* VoiceSearchView.swift in Sources */,
+				600E528B2E1569AD004D0346 /* BarcodeScannerView.swift in Sources */,
+				600E528C2E1569AD004D0346 /* FoodSearchBar.swift in Sources */,
+				600E528D2E1569AD004D0346 /* AICameraView.swift in Sources */,
+				600E528E2E1569AD004D0346 /* FoodSearchResultsView.swift in Sources */,
+				600E528F2E1569AD004D0346 /* AISettingsView.swift in Sources */,
 				897A5A9624C2175B00C4E71D /* BolusEntryView.swift in Sources */,
 				4F70C2131DE90339006380B7 /* StatusExtensionContext.swift in Sources */,
 				A9A056B324B93C62007CF06D /* CriticalEventLogExportView.swift in Sources */,
@@ -3458,6 +3510,7 @@
 				A999D40624663D18004C89D4 /* PumpManagerError.swift in Sources */,
 				437D9BA31D7BC977007245E8 /* PredictionTableViewController.swift in Sources */,
 				A987CD4924A58A0100439ADC /* ZipArchive.swift in Sources */,
+				600E529B2E1569D3004D0346 /* OpenFoodFactsService.swift in Sources */,
 				43F41C371D3BF32400C11ED6 /* UIAlertController.swift in Sources */,
 				A9CBE45C248ACC03008E7BA2 /* SettingsStore+SimulatedCoreData.swift in Sources */,
 				433EA4C41D9F71C800CD78FB /* CommandResponseViewController.swift in Sources */,
@@ -3475,6 +3528,9 @@
 				4372E490213CFCE70068E043 /* LoopSettingsUserInfo.swift in Sources */,
 				C174233C259BEB0F00399C9D /* ManualEntryDoseViewModel.swift in Sources */,
 				89CA2B3D226E6B13004D9350 /* LocalTestingScenariosManager.swift in Sources */,
+				600E52972E1569C5004D0346 /* OpenFoodFactsModels.swift in Sources */,
+				600E52982E1569C5004D0346 /* VoiceSearchResult.swift in Sources */,
+				600E52992E1569C5004D0346 /* BarcodeScanResult.swift in Sources */,
 				1D05219B2469E9DF000EBBDE /* StoredAlert.swift in Sources */,
 				E9B0802B253BBDFF00BAD8F8 /* IntentExtensionInfo.swift in Sources */,
 				C1E3862628247C6100F561A4 /* StoredLoopNotRunningNotification.swift in Sources */,
